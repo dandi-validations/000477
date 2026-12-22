@@ -1,0 +1,107 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-22 14:34:12,172 [    INFO] Validating 75 files
+2026-12-22 14:34:21,434 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:34:21,601 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:34:22,218 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:34:22,531 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:34:22,537 [    INFO] [1/75] sub-SKKS095/sub-SKKS095_ses-20210217T112224_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:22,561 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:34:22,572 [    INFO] [2/75] sub-SKKS095/sub-SKKS095_ses-20210217T110829_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:22,624 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:34:22,647 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:34:23,166 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:34:23,193 [    INFO] [3/75] sub-SKKS089/sub-SKKS089_ses-20210312T104937_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:23,358 [    INFO] [4/75] sub-SKKS089/sub-SKKS089_ses-20210312T102209_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:23,491 [    INFO] [5/75] sub-SKKS089/sub-SKKS089_ses-20210504T180535_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:23,568 [    INFO] [6/75] sub-SKKS089/sub-SKKS089_ses-20210518T163913_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:23,632 [    INFO] [7/75] sub-SKKS089/sub-SKKS089_ses-20210504T175041_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:24,027 [    INFO] [8/75] sub-SKKS089/sub-SKKS089_ses-20210405T145132_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:25,340 [    INFO] [9/75] sub-SKKS089/sub-SKKS089_ses-20210216T121508_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:25,798 [    INFO] [10/75] sub-SKKS089/sub-SKKS089_ses-20210405T150658_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:25,861 [    INFO] [11/75] sub-SKKS089/sub-SKKS089_ses-20210216T122844_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:26,193 [    INFO] [12/75] sub-SKKS089/sub-SKKS089_ses-20210312T103559_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:26,323 [    INFO] [13/75] sub-SKKS089/sub-SKKS089_ses-20210518T162426_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:26,402 [    INFO] [14/75] sub-SKKS094/sub-SKKS094_ses-20210304T101750_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:26,941 [    INFO] [15/75] sub-SKKS094/sub-SKKS094_ses-20210304T100347_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:27,038 [    INFO] [16/75] sub-SKKS094/sub-SKKS094_ses-20210217T103847_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:28,130 [    INFO] [17/75] sub-SKKS094/sub-SKKS094_ses-20210304T103250_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:28,845 [    INFO] [18/75] sub-SKKS094/sub-SKKS094_ses-20210217T102429_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:28,874 [    INFO] [19/75] sub-SKKS100/sub-SKKS100_ses-20210311T105810_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:29,082 [    INFO] [20/75] sub-SKKS100/sub-SKKS100_ses-20210311T104422_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:29,283 [    INFO] [21/75] sub-SKKS100/sub-SKKS100_ses-20210303T103600_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:29,404 [    INFO] [22/75] sub-SKKS100/sub-SKKS100_ses-20210311T111240_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:30,073 [    INFO] [23/75] sub-SKKS100/sub-SKKS100_ses-20210216T163419_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:30,139 [    INFO] [24/75] sub-SKKS100/sub-SKKS100_ses-20210303T101629_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:31,103 [    INFO] [25/75] sub-SKKS100/sub-SKKS100_ses-20210216T165128_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:31,586 [    INFO] [26/75] sub-SKKS091/sub-SKKS091_ses-20210518T175848_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:31,695 [    INFO] [27/75] sub-SKKS091/sub-SKKS091_ses-20210216T155649_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:31,958 [    INFO] [28/75] sub-SKKS091/sub-SKKS091_ses-20210405T163554_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:32,214 [    INFO] [29/75] sub-SKKS091/sub-SKKS091_ses-20210216T161154_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:32,250 [    INFO] [30/75] sub-SKKS091/sub-SKKS091_ses-20210303T112217_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:33,397 [    INFO] [31/75] sub-SKKS091/sub-SKKS091_ses-20210311T114937_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:33,647 [    INFO] [32/75] sub-SKKS091/sub-SKKS091_ses-20210504T190709_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:34,074 [    INFO] [33/75] sub-SKKS091/sub-SKKS091_ses-20210311T113531_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:34,551 [    INFO] [34/75] sub-SKKS091/sub-SKKS091_ses-20210311T120401_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:34,827 [    INFO] [35/75] sub-SKKS091/sub-SKKS091_ses-20210303T110330_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:35,210 [    INFO] [36/75] sub-SKKS091/sub-SKKS091_ses-20210518T174412_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:35,671 [    INFO] [37/75] sub-SKKS091/sub-SKKS091_ses-20210504T192421_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:35,980 [    INFO] [38/75] sub-SKKS092/sub-SKKS092_ses-20210304T122622_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:36,060 [    INFO] [39/75] sub-SKKS091/sub-SKKS091_ses-20210405T165051_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:36,808 [    INFO] [40/75] sub-SKKS092/sub-SKKS092_ses-20210217T090900_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:36,862 [    INFO] [41/75] sub-SKKS092/sub-SKKS092_ses-20210304T121047_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:37,413 [    INFO] [42/75] sub-SKKS103/sub-SKKS103_ses-20210304T111435_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:37,565 [    INFO] [43/75] sub-SKKS092/sub-SKKS092_ses-20210304T115643_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:37,843 [    INFO] [44/75] sub-SKKS103/sub-SKKS103_ses-20210304T113134_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:38,517 [    INFO] [45/75] sub-SKKS103/sub-SKKS103_ses-20210304T105956_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:39,003 [    INFO] [46/75] sub-SKKS088/sub-SKKS088_ses-20210504T172457_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:39,642 [    INFO] [47/75] sub-SKKS088/sub-SKKS088_ses-20210518T160036_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:39,714 [    INFO] [48/75] sub-SKKS088/sub-SKKS088_ses-20210405T140935_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:39,718 [    INFO] [49/75] sub-SKKS088/sub-SKKS088_ses-20210303T124253_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:40,146 [    INFO] [50/75] sub-SKKS088/sub-SKKS088_ses-20210216T113527_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:40,922 [    INFO] [51/75] sub-SKKS088/sub-SKKS088_ses-20210518T154530_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:41,073 [    INFO] [52/75] sub-SKKS088/sub-SKKS088_ses-20210405T142558_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:41,123 [    INFO] [53/75] sub-SKKS088/sub-SKKS088_ses-20210216T115102_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:41,982 [    INFO] [54/75] sub-SKKS088/sub-SKKS088_ses-20210303T130200_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:42,443 [    INFO] [55/75] sub-SKKS097/sub-SKKS097_ses-20210217T120353_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:42,551 [    INFO] [56/75] sub-SKKS088/sub-SKKS088_ses-20210504T170825_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:42,783 [    INFO] [57/75] sub-SKKS097/sub-SKKS097_ses-20210217T114948_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:42,986 [    INFO] [58/75] sub-SKKS093/sub-SKKS093_ses-20210304T131926_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:43,826 [    INFO] [59/75] sub-SKKS093/sub-SKKS093_ses-20210217T094707_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:44,059 [    INFO] [60/75] sub-SKKS093/sub-SKKS093_ses-20210217T100038_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:44,310 [    INFO] [61/75] sub-SKKS093/sub-SKKS093_ses-20210304T124942_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:44,344 [    INFO] [62/75] sub-SKKS093/sub-SKKS093_ses-20210304T130308_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:45,370 [    INFO] [63/75] sub-SKKS090/sub-SKKS090_ses-20210312T095733_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:45,435 [    INFO] [64/75] sub-SKKS090/sub-SKKS090_ses-20210303T120944_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:45,570 [    INFO] [65/75] sub-SKKS090/sub-SKKS090_ses-20210518T172103_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:46,258 [    INFO] [66/75] sub-SKKS090/sub-SKKS090_ses-20210405T160703_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:46,540 [    INFO] [67/75] sub-SKKS090/sub-SKKS090_ses-20210312T092623_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:46,640 [    INFO] [68/75] sub-SKKS090/sub-SKKS090_ses-20210216T153426_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:47,522 [    INFO] [69/75] sub-SKKS090/sub-SKKS090_ses-20210518T170503_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:47,759 [    INFO] [70/75] sub-SKKS090/sub-SKKS090_ses-20210504T182915_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:47,984 [    INFO] [71/75] sub-SKKS090/sub-SKKS090_ses-20210216T152112_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:48,295 [    INFO] [72/75] sub-SKKS090/sub-SKKS090_ses-20210303T115136_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:48,569 [    INFO] [73/75] sub-SKKS090/sub-SKKS090_ses-20210405T153242_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:49,141 [    INFO] [74/75] sub-SKKS090/sub-SKKS090_ses-20210312T094026_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:49,384 [    INFO] [75/75] sub-SKKS090/sub-SKKS090_ses-20210504T184425_behavior+ophys.nwb: 4 issues
+2026-12-22 14:34:50,919 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 375
+By severity:
+  WARNING: 300
+  INFO: 75
+By validator:
+  nwbinspector: 300
+  dandi: 75
+By standard:
+  N/A: 300
+  DANDI-LAYOUT: 75
+2026-12-22 14:34:50,920 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.22-14.34.10Z-4342.log
+2026-12-22 14:34:51,694 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.22-14.34.51Z-22119.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
